@@ -1,0 +1,376 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+section{
+    width: 100%;
+    height: 100vh;
+    background-image: url(bg1.png);
+    background-size: cover;
+    background-position: center;
+    
+}
+section nav{
+    display: flex;
+    align-items:center;
+    justify-content: space-around;
+    box-shadow: 0 0 10px #000;
+    background: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+section nav .logo{
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff00bf;
+    margin: 5px 0;
+    position: relative;
+    left: -4%;
+}
+section nav .logo span{
+    color: #2e0053;
+    
+}
+section nav ul{
+    list-style: none;
+}
+section nav ul li{
+    display: inline-block;
+    margin: 5px 15px;
+}
+section nav ul li a{
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+section nav ul li a:hover{
+    background: #ff00bf;
+    color: #fff;
+    border-radius: 5px;
+}
+section nav .icons{
+    margin: 5px 0;
+    font-size: 18px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+section nav .icons i:hover{
+    color: #ff00bf;
+
+}
+section .main .main-content{
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+}
+section .main .main-content .main-title h1{
+    font-size: 50px;
+    font-family: pyxidium quick;
+    background: linear-gradient(to right,#c72092,#6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    top: 45px;
+    left: 5%;
+}
+section .main .main-content .main-title h1 span{
+    font-size: 70px;
+    background: linear-gradient(to right,#c72092,#6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+section .main .main-content .main-title p{
+    font-size: 18px;
+    color: #000;
+    margin: 20px 0;
+    position: relative;
+    left: 5%;
+}
+section .main .main-content .main-img img{
+    width: 500px;
+    position: relative; 
+    left: 20px;
+    top: 75px;
+}
+section .main .social-icon{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%,-50%);
+    font-size: 19px;
+}
+section .main .social-icon i{
+    margin:8px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+section .main .social-icon i:hover{
+    color: #ff00bf;
+}
+section .main .buttton{
+    position: absolute;
+    left: 6%;
+    padding: 10px 20px;
+    background:linear-gradient(to right,#c72092,#6c14d0);
+    border: none;
+    border-radius: 30px;
+}
+section .main .buttton a{
+    color: #fff;
+    text-decoration: none;
+}
+section .main .buttton i{
+    color: #fff;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+section .main .buttton:hover i{
+    transform: translatex(6px);
+}
+.container h1{
+    font-size: 60px;
+    font-family: pyxidium quick;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right,#c72092,#6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    top: 45px;
+    left: 5%;
+}
+.container .row g-4 .col-lg-3 col-md-4 col-sm-6{
+    box-shadow: hwb(268 8% 18%);
+}
+/* كروت المنتجات فقط */
+.product-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(108, 20, 208, 0.3);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+/* تأثير عند الوقوف */
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(108, 20, 208, 0.6);
+}
+.product-card .btn {
+    background: linear-gradient(to right,#c72092,#2e0053);
+}
+.prodect-star i{
+    color: gold;
+     font-size: 18px;
+}
+
+
+/*About*/
+.About {
+    width: 100%;
+    height: 100vh;
+    padding: 35px 0;
+}
+.About h1{
+    font-size: 60px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(0, 0, 0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.About h1 span{
+    background: linear-gradient(to right,#c72092,#2e0053);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-left: 15px;
+}
+.About .about-main{
+    position: relative;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.About .about-main .about-image{
+    display: flex;
+    margin-top: 50px;
+}
+.About .about-main .about-image .about-small-image {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 15px;
+}
+.About .about-main .about-image .about-small-image img{
+    height: 92px;    
+    margin: 5px;
+    cursor: pointer;
+    background: linear-gradient(to right,#c72092,#2e0053);
+    display: block;
+    border-radius: 6px;
+    padding: 5px 5px;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+    opacity: 0.8;
+    transition: 0.3s;
+}
+.About .about-main .about-image .about-small-image img:hover{
+    opacity:1;
+
+}
+
+.About .about-main .image-contaner{
+    padding: 10px;
+    display: flex;
+}
+.About .about-main .image-contaner img{
+    border:3px solid #6c14d0 ;
+    border-radius: 20px ;
+    height: 420px;
+    padding: 30px;
+    box-shadow: 0 0 8px #6c14d0;
+}
+.About .about-main .about-text{
+    margin-top: 45px;
+}
+.About .about-main .about-text p{
+    background: linear-gradient(to right,#c72092,#2e0053);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border-radius: 20px ;
+    line-height: 22px;
+    width: 600px;
+    padding: 25px;
+    text-align: justify;
+    border: 2px solid #2e0053;
+    box-shadow: 0 0 8px #6c14d0;
+}
+.About .about-btn{
+    color: #000;
+    background: none;
+    position: relative;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding:10px 25px;
+    border: 2px solid #c72092;
+    text-decoration: none;
+    box-shadow: 0 0 8px #ff00bf;
+    transition: 0.5s;
+}
+.About .about-btn:hover{
+    border: 2px solid transparent;
+    background: #ff00bf;
+    color: #fff;
+}
+/* Review */
+
+.review{
+    width: 100%;
+    height: 100vh;
+    padding-top:80px ;
+
+}
+.review h1{
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+        text-transform: uppercase;
+}
+.review h1 span{
+    background: linear-gradient(to right,#c72092,#2e0053);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-left: 15px;
+}
+.review .review-box{
+    width: 95%;
+    position: relative;
+    top: 7%;
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+    margin:0 auto ;
+}
+.review .profile .profile-image{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 5px 0;
+    box-shadow: 0 0 10px rgba( 0 0 0 0.5);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.review .profile:hover .profile-image{
+    transform: scale(1.2);
+}
+.review .profile-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.review .profile{
+    display:flex ;
+    align-items: center;
+}
+
+.review .review-box .review-card{
+    width: 6500px;
+    background: #fff;
+    padding:20px 25px;
+    border-radius: 15px;
+    margin: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+.review .review-box .review-card .card-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.review .review-box .review-card .card-top .profile .name{
+    margin-left: 20px;
+    line-height: 22px;
+}
+
+.review .review-box .review-card .card-top .profile .name strong{
+    font-size: 20px;
+}
+
+.review .review-box .review-card .card-top .profile .name .like i{
+    color: orange;
+    display: inline-block;
+    font-size: 12px;
+}
+.review .review-box .review_card .comment p{
+    text-align: justify;
+    line-height: 22px;
+    margin-top: 15px;
+}
+.review-card-custom {
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.review-card-custom:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(108, 20, 208, 0.4);
+}
